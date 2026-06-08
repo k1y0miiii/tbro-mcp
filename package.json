@@ -1,0 +1,45 @@
+{
+  "name": "@k1y0mi/glyph-mcp",
+  "version": "0.1.0",
+  "description": "MCP-сервер: токеноэкономный веб-поиск и фетч через TUI-браузер glyph",
+  "type": "module",
+  "bin": {
+    "glyph-mcp": "build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "start": "node build/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "web-search",
+    "glyph",
+    "tui-browser"
+  ],
+  "author": "k1y0mi",
+  "license": "MIT",
+  "homepage": "https://github.com/k1y0miiii/glyph-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/k1y0miiii/glyph-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/k1y0miiii/glyph-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.6.0"
+  }
+}
