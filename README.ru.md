@@ -1,6 +1,6 @@
 # glyph-mcp
 
-[English version](README.md)
+[English](README.md) · **Русский**
 
 MCP-сервер, который даёт Claude два веб-инструмента — `web_search` и `web_fetch`, —
 возвращающих готовый текст вместо HTML. Страницы рендерит терминальный браузер

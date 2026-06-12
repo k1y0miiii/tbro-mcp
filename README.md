@@ -1,6 +1,6 @@
 # glyph-mcp
 
-[Русская версия](README.ru.md)
+**English** · [Русский](README.ru.md)
 
 An MCP server that gives Claude two web tools — `web_search` and `web_fetch` —
 that return plain text instead of HTML. Pages are rendered through the
